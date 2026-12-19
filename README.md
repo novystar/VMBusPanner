@@ -1,4 +1,4 @@
-A small accessibility program for voicemeeter users to balance hearing on the A1 output bus without affecting signal sent to other programs. Written in java.
+A small accessibility program for voicemeeter users to balance hearing on the A1 output bus without affecting signal sent to other programs.
 
 It uses the left and right channels on the Bus EQ section so for this to work the [EQ] button must be enabled in the master section, feel free to turn off any filters.
 
