@@ -24,9 +24,7 @@ public class VMBusPanner {
     private static JLabel label;
 
     enum StepType {
-        RESET(() -> {
-            setParams(0, 0);
-        }),
+        RESET(() -> setParams(0, 0)),
 
         LEFT(() -> {
             Voicemeeter.areParametersDirty();
